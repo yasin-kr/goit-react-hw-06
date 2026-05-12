@@ -1,0 +1,59 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  line-height: 1.5;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: #172026;
+  background:
+    radial-gradient(circle at 20% 18%, rgb(29 111 220 / 26%), transparent 30%),
+    radial-gradient(circle at 82% 14%, rgb(53 163 122 / 24%), transparent 28%),
+    radial-gradient(circle at 50% 90%, rgb(244 174 82 / 26%), transparent 34%),
+    linear-gradient(135deg, #dfeaff 0%, #f3fbf7 48%, #fff1d8 100%);
+  font-family:
+    Inter,
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  margin: 0;
+}
+
+ul,
+ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
